@@ -1,0 +1,10 @@
+pandas==2.3.3
+numpy==2.0.2
+scikit-learn==1.6.1
+requests==2.32.5
+openpyxl==3.1.5
+xlrd==2.0.2
+pytest==8.4.2
+geopandas==1.0.1
+pyogrio==0.11.1
+pypdf>=5.0

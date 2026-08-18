@@ -1,0 +1,8 @@
+cycle,comparison_type,prior_presidential_dem_margin,current_national_dem_margin,national_environment_movement,source
+2012,presidential,7.377695,3.927725,-3.449970,FEC official election results
+2014,house,3.927725,-5.887177,-9.814902,FEC official election results
+2016,presidential,3.927725,2.226578,-1.701147,FEC official election results
+2018,house,2.226578,8.722203,6.495625,FEC official election results
+2020,presidential,2.226578,4.539670,2.313092,FEC official election results
+2022,house,4.539670,-2.857826,-7.397496,FEC official election results
+2024,presidential,4.539670,-1.500344,-6.040014,FEC official election results

@@ -1,0 +1,47 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+# Source archives and generated analytical data stay local. Published,
+# lightweight map/CMO/forecast exports live under docs/data instead.
+data/raw/
+data/processed/
+data/manual/
+
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.zip
+*.part
+*.log
+
+# Legislative-record and ideology work is intentionally outside the public
+# map/CMO/forecast repository history.
+scripts/acquire_2025_house_ideology.py
+scripts/acquire_legislative_caucus_rosters.py
+scripts/audit_texas_journal_rollcalls.py
+scripts/build_legislator_caucus_memberships.py
+scripts/build_texas_legislator_vote_identities.py
+scripts/classify_texas_rollcalls_ollama.py
+scripts/download_texas_89th_journals.py
+scripts/download_texas_bill_history.py
+scripts/download_texas_historical_journals.py
+scripts/extract_texas_journal_rollcalls.py
+scripts/inventory_texas_journals.py
+scripts/inventory_texas_legislative_sources.py
+scripts/normalize_texas_bill_history.py
+scripts/run_texas_bill_history_mirror.ps1
+scripts/texas_ideology_ontology.py
+project_docs/methodology/IDEOLOGY.md
+project_docs/methodology/TEXAS_LEGISLATIVE_IDEOLOGY.md
+project_docs/audits/CAUCUS_IDENTITY_LINKAGE.md
+project_docs/audits/CAUCUS_SOURCE_AUDIT.md
+
+# Internal coordination currently contains the excluded legislative workstream.
+AGENTS.md
+project_docs/coordination/
+scripts/validate_agent_workflow.py
+scripts/tests/test_agent_workflow.py
+artifacts/
+.env
+token.env
